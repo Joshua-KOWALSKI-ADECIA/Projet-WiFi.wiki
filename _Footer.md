@@ -1,1 +1,0 @@
-![](X:\j.kowalski\ADECIA\Logo CR\LOGOS SIGLES 2022.png)
